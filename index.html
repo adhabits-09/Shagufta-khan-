@@ -18,13 +18,14 @@
 (function(){var p=new URLSearchParams(location.search).get('page'),d=document.documentElement,t={privacy:'Privacy Policy',terms:'Terms','thank-you':'Thank you'};
 d.classList.add('js');onerror=function(){d.classList.remove('js')};d.dataset.page=t[p]?p:'home';if(t[p])document.title=t[p]+' | Shagufta Khan'})();
 </script>
-<!-- Meta Pixel: PageView on every page. Lead and Contact fire only on the thank-you page, after a real form. -->
+<!-- Meta Pixel: PageView on every page, and Contact once on the thank-you page after a real form. Nothing else. -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
 n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
 (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('set','autoConfig',false,'580298405136739');
 fbq('init','580298405136739');
 fbq('track','PageView');
 </script>
@@ -290,6 +291,7 @@ form{padding:14px 22px 22px;display:grid;gap:13px}fieldset{border:0;min-width:0}
 .err{display:none;color:#a3231a;font-weight:500;margin-top:5px;font-size:.96rem;line-height:1.35}.bad .err{display:block}.bad input[type=text],.bad input[type=tel],.bad .ch span{border-color:#c0392b}
 .two>.bad .err{width:max-content;max-width:min(78vw,400px)}
 #pick{color:var(--soft);line-height:1.35}#pick:empty{display:none}
+.agr{font-size:.92rem;line-height:1.45;color:var(--soft);text-align:center}.agr a{color:var(--petal2)}
 form .btn{width:100%}form .btn[disabled]{opacity:.6;pointer-events:none}
 
 /* privacy, terms, thank you */
@@ -436,27 +438,29 @@ form .btn{width:100%}form .btn[disabled]{opacity:.6;pointer-events:none}
 <p id="pick"></p>
 <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name" maxlength="60" aria-describedby="e1"><div class="err" id="e1">Please write your name.</div></div>
 <div class="field"><label for="phone">WhatsApp number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="17" placeholder="10 digits" aria-describedby="e2"><div class="err" id="e2">Please check the number. It needs 10 digits and starts with 6, 7, 8 or 9.</div></div>
-<div class="two"><div class="field"><label for="age">Age</label><input id="age" type="text" inputmode="numeric" autocomplete="off" maxlength="2" placeholder="18+" aria-describedby="e3"><div class="err" id="e3">Please write your age. The programme is for 18 and above.</div></div>
-<fieldset class="field" id="gender"><legend>Gender</legend><div class="ch"><label><input type="radio" name="gender" value="female"><span>Female</span></label><label><input type="radio" name="gender" value="male"><span>Male</span></label><label><input type="radio" name="gender" value="other"><span>Other</span></label></div><div class="err">Please choose one.</div></fieldset></div>
 <fieldset class="field" id="prof"><legend>Profession</legend><div class="ch"><label><input type="radio" name="prof" value="Student"><span>Student</span></label><label><input type="radio" name="prof" value="Housewife"><span>Housewife</span></label><label><input type="radio" name="prof" value="Working Professional"><span>Working Professional</span></label><label><input type="radio" name="prof" value="Other"><span>Other</span></label></div><div class="err">Please choose one.</div></fieldset>
-<div class="field"><label class="ck"><input id="consent" type="checkbox"><span>I am 18 or older, and I agree to be contacted on WhatsApp about this enquiry as explained in the <a href="?page=privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label><div class="err">Please tick this so we can reply.</div></div>
 <button class="btn" type="submit" id="submit">Get details on WhatsApp</button>
+<p class="agr">By sending this form, you agree that we can reply to you on WhatsApp about this enquiry, as explained in the <a href="?page=privacy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
 </form></dialog>
 </div>
 
 <div data-view="privacy">
-<div class="dt"><div class="w"><a class="brand" href="./"><svg aria-hidden="true"><use href="#fl"/></svg>Shagufta Khan</a><h1>Privacy Policy</h1><p>Last updated: 29 December 2026</p></div></div>
+<div class="dt"><div class="w"><a class="brand" href="./"><svg aria-hidden="true"><use href="#fl"/></svg>Shagufta Khan</a><h1>Privacy Policy</h1><p>Last updated: 2 January 2027</p></div></div>
 <div class="w doc">
 <p>This page explains, in simple words, what this website collects, why, and what you can ask us to do. “We” means Shagufta Khan and the team that helps with this programme.</p>
-<h2>What we collect</h2><ul><li><strong>What you type in the form:</strong> your name, WhatsApp number, age, gender and profession, and your tick that you are 18 or older.</li><li><strong>About the form:</strong> which button you used and the skills you picked on the page.</li><li><strong>About your visit:</strong> the Meta Pixel records page visits, that a form was sent and that WhatsApp was opened from the thank-you page. Your name, number and answers are not sent to it. It may use cookies and receive technical details such as your browser, device and IP address.</li></ul>
+<h2>What we collect</h2><ul><li><strong>What you type in the form:</strong> your name, WhatsApp number and profession.</li><li><strong>About the form:</strong> which button you used and the skills you picked on the page.</li><li><strong>About your visit:</strong> the Meta Pixel records page visits, and that WhatsApp was opened after a form was sent. Your name, number and answers are not sent to it. It may use cookies and receive technical details such as your browser, device and IP address.</li></ul>
 <p>We never ask for bank or card details, passwords, OTPs or identity numbers on this website.</p>
 <h2>Why we use it</h2><ul><li>To answer your enquiry on WhatsApp.</li><li>To keep a record of enquiries.</li><li>To see how the website and our ads perform, and to show ads to relevant people.</li></ul>
-<h2>Your consent</h2><p>We message you because you ticked the box and sent the form. To stop, reply STOP on WhatsApp at any time.</p>
+<h2>Your consent</h2><p>We message you because you sent the form, and the line under its button says that we will reply on WhatsApp. To stop, reply STOP on WhatsApp at any time.</p>
 <h2>Where the information goes</h2><ul><li><strong>Google Sheets:</strong> form details are saved in a sheet used to manage enquiries.</li><li><strong>WhatsApp:</strong> your details are in the message that you choose to send.</li><li><strong>Meta:</strong> visit data goes to Meta through the pixel.</li><li><strong>Hosting and Google Fonts:</strong> the services that deliver this page receive basic technical data.</li></ul><p>We do not sell your information. These services may process data outside India.</p>
+<h2>How we protect it</h2>
+<p>The form is sent over a secure (HTTPS) connection. No website or online storage can promise complete security, so please do not send passwords, OTPs or card details in the form or on WhatsApp.</p>
 <h2>How long we keep it</h2><p>As long as it is needed to answer you and manage the programme, or until you ask us to delete it, unless the law needs us to keep it longer.</p>
-<h2>What you can ask for</h2><p>You can ask to see, correct or delete your information, or take back your consent. You can also clear cookies in your browser and change ad settings in your Facebook or Instagram account.</p>
+<h2>What you can ask for</h2><p>You can ask to see, correct or delete your information, or take back your consent at any time. If you take it back, we stop messaging you. You can also clear cookies in your browser and change ad settings in your Facebook or Instagram account.</p>
+<h2>Other websites and course companies</h2>
+<p>This page links to other services, such as WhatsApp, which follow their own privacy policies. If you later buy a course from a training company, that company's own privacy policy, terms and refund rules apply to the purchase. Please read them before you pay.</p>
 <h2>Age</h2><p>The programme and the form are for people aged 18 and above. If someone younger has sent details, tell us and we will delete them.</p>
-<h2>Contact</h2><p>Message us on WhatsApp at <a href="https://wa.me/919335364781">+91 93353 64781</a>. If this policy changes, the new version will be on this page with a new date.</p>
+<h2>Contact</h2><p>For any privacy question, request or complaint, message us on WhatsApp at <a href="https://wa.me/919335364781">+91 93353 64781</a>. If this policy changes, the new version will be on this page with a new date.</p>
 </div><footer><div class="w"><div class="ft"><a class="brand" href="./"><svg aria-hidden="true"><use href="#fl"/></svg>Shagufta Khan</a><div><a href="https://wa.me/919335364781">+91 93353 64781</a><a href="?page=privacy">Privacy Policy</a><a href="?page=terms">Terms</a></div></div><p class="fine">This page shares information about a learning programme. It is not a job offer and promises no income or result.<br>This site is not part of Facebook, Instagram or WhatsApp, and is not endorsed by Meta Platforms, Inc.</p><p class="pw">Powered by <b>AdHabits</b></p></div></footer></div>
 
 <div data-view="terms">
@@ -497,14 +501,13 @@ const PETAL='M10 0C17 6 17 15 10 20C3 15 3 6 10 0Z';
 if(!calm){const n=innerWidth<760?6:11;let a='';for(let i=0;i<n;i++)a+=`<svg viewBox="0 0 20 20" style="--x:${(i*97/n+3).toFixed(1)}%;--z:${14+i*7%15}px;--t:${19+i*5%13}s;--dl:-${i*7%26}s"><path d="${PETAL}"/></svg>`;byId('air').insertAdjacentHTML('beforeend',a)}
 
 if(view==='thank-you'){
-  /* Lead: once for each form sent. Contact: once, when this person goes on to WhatsApp. No name, number or answer is sent to the pixel. */
+  /* Contact: once for each form sent, when this person goes on to WhatsApp. No Lead event. No name, number or answer is sent to the pixel. */
   const b=byId('waButton'),m=byId('tm'),ev=n=>{try{fbq('track',n)}catch(_){}};
   try{const S=sessionStorage,u=S.getItem('wa');
     const contact=()=>{if(!S.getItem('contact_done')){S.setItem('contact_done','1');ev('Contact')}};
     if(u){
       /* every WhatsApp link here opens the ready message */
       $$('[data-view="thank-you"] a[href*="wa.me/"]').forEach(a=>{a.href=u;a.addEventListener('click',contact)});
-      if(!S.getItem('lead_done')){S.setItem('lead_done','1');ev('Lead')}
       /* if the internet dropped while the form was sending, send it to the Sheet once more */
       const again=S.getItem('retry');if(again){S.removeItem('retry');fetch(again,{method:'POST',mode:'no-cors',keepalive:true}).catch(()=>S.setItem('retry',again))}
       if(!S.getItem('wa_done')){S.setItem('wa_done','1');setTimeout(contact,1200);setTimeout(()=>{location.href=u},2000)}
@@ -588,9 +591,9 @@ if(view==='home'){
   /* form */
   const dlg=byId('dlg'),form=byId('form'),grow=byId('grow');let source='Website';
   const cleanPhone=()=>{const p=byId('phone').value.replace(/\D/g,'');return p.length>10?p.replace(/^(91|0)(?=\d{10}$)/,''):p};
-  const pick1=n=>form.querySelector("[name="+n+"]:checked"),age=()=>byId("age").value.replace(/\D/g,"");
-  const check=()=>({name:byId('name').value.trim().length>1,phone:/^[6-9]\d{9}$/.test(cleanPhone()),age:+age()>=18,gender:!!pick1("gender"),prof:!!pick1("prof"),consent:byId('consent').checked});
-  const tend=()=>grow.dataset.n=Math.floor(Object.values(check()).filter(Boolean).length/6*4+.34);
+  const pick1=n=>form.querySelector("[name="+n+"]:checked");
+  const check=()=>({name:byId('name').value.trim().length>1,phone:/^[6-9]\d{9}$/.test(cleanPhone()),prof:!!pick1("prof")});
+  const tend=()=>grow.dataset.n=Math.floor(Object.values(check()).filter(Boolean).length/3*4+.34);
   document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b)return;source=b.dataset.open;if(where!=='slot'){seen();goHome()}
     byId('pick').textContent=picked.size?'You opened: '+[...picked].join(', '):'';tend();dlg.showModal();document.body.style.overflow='hidden'});
   byId('x').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});dlg.addEventListener('close',()=>document.body.style.overflow='');
@@ -600,13 +603,13 @@ if(view==='home'){
     const ok=check();for(const k in ok)byId(k).closest('.field').classList.toggle('bad',!ok[k]);
     const bad=Object.keys(ok).find(k=>!ok[k]);if(bad){(form.querySelector("[name="+bad+"]")||byId(bad)).focus();return}
     byId('submit').disabled=true;
-    const name=byId('name').value.trim(),phone=cleanPhone(),a=age(),g=pick1("gender").value,p=pick1("prof").value,skills=[...picked].join(', ');
+    const name=byId('name').value.trim(),phone=cleanPhone(),p=pick1("prof").value,skills=[...picked].join(', ');
     /* same field names and sending method as the Sheet expects */
-    const params=new URLSearchParams({name,phone,age:a,gender:g,profession:p,source:source+(skills?' | '+skills:'')+' | '+CLIENT});
+    const params=new URLSearchParams({name,phone,age:'Not asked',gender:'Not asked',profession:p,source:source+(skills?' | '+skills:'')+' | '+CLIENT});
     const sheet=SCRIPT_URL+'?'+params.toString(),save=fetch(sheet,{method:'POST',mode:'no-cors',keepalive:true}).catch(()=>{try{sessionStorage.setItem('retry',sheet)}catch(_){}});
-    const msg=`Hello Ma'am,\n\nI am interested in your program. Here are my details:\n\nName: ${name}\nPhone: ${phone}\nAge: ${a}\nGender: ${g}\nProfession: ${p}\n\nPlease share next steps. Thank you!`;
+    const msg=`Hello Ma'am,\n\nI am interested in your program. Here are my details:\n\nName: ${name}\nPhone: ${phone}\nProfession: ${p}\n\nPlease share next steps. Thank you!`;
     /* kept in this tab only, never in the page address, so the pixel cannot read it */
-    try{sessionStorage.setItem('wa','https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(msg));['wa_done','lead_done','contact_done','retry'].forEach(k=>sessionStorage.removeItem(k))}catch(_){}
+    try{sessionStorage.setItem('wa','https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(msg));['wa_done','contact_done','retry'].forEach(k=>sessionStorage.removeItem(k))}catch(_){}
     await Promise.race([save,new Promise(r=>setTimeout(r,1500))]);
     location.href=location.pathname+'?page=thank-you';
   });
